@@ -3,7 +3,7 @@ var channels = [
   {
     "name": "NTV Kenya",
     "type": "youtube",
-    "url": "Z9Lwmfojd1c",
+    "url": "UCqBJ47FjJcl61fmSbcadAVg",
     "logo": "https://static.ntvkenya.co.ke/assets/brand-logos/ntv-logo-white.png",
     "rating": "N/A",
     "category": "National"
