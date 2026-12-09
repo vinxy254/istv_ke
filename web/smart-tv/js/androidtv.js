@@ -84,6 +84,25 @@ var channels = [
     "rating": "N/A",
     "category": "National"
   },
+  
+  {
+    "name": "Switch TV",
+    "type": "m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(XAi8GUd4qtwQXHAY3yHT63JWfkoESmxJ2jm86zAV1yMJQml77ScDyv5MvEkzl0D7jLgqAsX-pdQDaVg7gZkBeXvT-s5hwiPf1mT9vPe39qf1XDzltRyl2o1zlFMIu560LLFEOO_SY0R1L0elKShdVjJJgbn0x6CUM8AbOd8NfCj4WsyoUXbMbGCH_Avu8IwH)/dm/005/3/xasiw62/s/live-h264-480.m3u8#cell=lcf-eu-north-1b",
+    "logo": "https://i.imgur.com/K0Et3vD.png",
+    "rating": "N/A",
+    "category": "National"
+  },
+
+    {
+    "name": "PPP TV",
+    "type": "m3u8",
+    "url": "https://video.pppfan.com/hls/master.m3u8",
+    "logo": "https://video.pppfan.com/hls/master.m3u8",
+    "rating": "N/A",
+    "category": "National"
+  },
+  
   {
     "name": "Ebru Africa",
     "type": "stream",
@@ -121,6 +140,38 @@ var channels = [
     "type": "m3u8",
     "url": "https://207639.global.ssl.fastly.net/652949a03567cd3c766a21f0/live_6c33b9a069cf11eebe6363d9db657015/index.m3u8",
     "logo": "images/family-tv-live.jpeg",
+    "rating": "N/A",
+    "category": "National"
+  },
+    {
+    "name": "Faith TV",
+    "type": "m3u8",
+    "url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796823762/ei/cgYZa-32MuDQmLAPnsOxsA4/ip/105.29.172.11/id/7Y08FycUnUE.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/tx/51929567/txs/51929566%2C51929567%2C51929568/hfr/1/demuxed/1/maudio/1/bui/AZIlyCgzXTTXv5vkyOiAtbKCVVLcB2O8f-Ow8NqyA2XLL0an23JHYAAph46iHcyWYPU5kf49NJ85f35r/spc/nfZ8ZsfF1QqwpS-8a5ChrbSy6rH6Wsv-oIvc8kKxciEvqQLJuAj1pGAlQEM5/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52390982/dover/13/itag/0/playlist_type/LIVE/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Ctx%2Ctxs%2Chfr%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRAIgebSkLE3e_dPeUG7FkBub-iwbTT3V1_mVhVFbFOfXmP4CIG3W82U3bji0tqBv6A5_4kXXq5mOBKFlXkWB3Q-Vqgjj/file/index.m3u8",
+    "logo": "https://i.imgur.com/HxyDjxO.png",
+    "rating": "N/A",
+    "category": "National"
+  },
+  {
+    "name": "Hope Channel",
+    "type": "m3u8",
+    "url": "https://jstre.am/live/jsl:ormpCXeK3KR.m3u8",
+    "logo": "https://i.imgur.com/aiV9bi2.png",
+    "rating": "N/A",
+    "category": "National"
+  },
+  {
+    "name": "Elevate TV",
+    "type": "m3u8",
+    "url": "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
+    "logo": "https://i.imgur.com/M7xaQ7o.jpg",
+    "rating": "N/A",
+    "category": "National"
+  },
+    {
+    "name": "Elevate TV",
+    "type": "m3u8",
+    "url": "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
+    "logo": "https://i.imgur.com/M7xaQ7o.jpg",
     "rating": "N/A",
     "category": "National"
   },
@@ -162,8 +213,8 @@ var channels = [
   {
     "name": "Weru TV",
     "type": "stream",
-    "url": "https://ok.ru/videoembed/330582007485?nochat=1&autoplay=0",
-    "logo": "images/weru-tv-live.jpeg",
+    "url": "https://ok.ru/videoembed/14785780981359?nochat=1&autoplay=1",
+    "logo": "https://i.imgur.com/3Fr5tyS.png",
     "rating": "N/A",
     "category": "Local"
   },
