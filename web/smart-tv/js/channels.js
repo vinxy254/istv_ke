@@ -110,7 +110,7 @@ const channels = [
   },
   {
     name: "Switch TV",
-    type: "m3u8",
+    type: "stream",
     streamUrl: "https://geo.dailymotion.com/player/xh1xv.html?video=xasiw62",
     logo: "https://i.imgur.com/K0Et3vD.png",
     category: "National",
@@ -185,7 +185,7 @@ const channels = [
     name: "ELevate TV",
     type: "m3u8",
     streamUrl: "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
-    logo: "https://livetvke.com/images/younibtv.jpg",
+    logo: "https://lh3.googleusercontent.com/a-/ALV-UjURX8Z-0JG41zTDxJdHQ2BmyZhITEmQ2-GIzUEKWnk9Iw=s96-c",
     category: "National",
     Rating: "N/A",
     infoPage: "N/A"
@@ -281,16 +281,6 @@ const channels = [
     type: "m3u8",
     streamUrl: "https://goliveafrica.media:9998/live/6a479dc9e258a/index.m3u8",
     logo: "https://lh3.googleusercontent.com/a-/AD5-WCkPUIDkiRJryQwNFge3wDHHHmH3gN7EAgLHnBge=s96-c",
-    category: "Local",
-    Rating: "N/A",
-    infoPage: "N/A"
-  },
-
-  {
-    name: "Elevate TV",
-    type: "m3u8",
-    streamUrl: "https://goliveafrica.media:9998/live/6a296d78b155e/index.m3u8",
-    logo: "https://lh3.googleusercontent.com/a-/ALV-UjURX8Z-0JG41zTDxJdHQ2BmyZhITEmQ2-GIzUEKWnk9Iw=s96-c",
     category: "Local",
     Rating: "N/A",
     infoPage: "N/A"
