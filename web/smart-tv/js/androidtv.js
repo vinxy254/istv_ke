@@ -67,14 +67,7 @@ var channels = [
     "rating": "N/A",
     "category": "National"
   },
-  {
-    "name": "Parliament TV",
-    "type": "youtube",
-    "url": "https://www.youtube.com/embed/aszsHfAKjfk",
-    "logo": "images/parliamenttv.jpeg",
-    "rating": "N/A",
-    "category": "National"
-  },
+
 
   {
     "name": "TV 47",
@@ -87,8 +80,8 @@ var channels = [
   
   {
     "name": "Switch TV",
-    "type": "m3u8",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(XAi8GUd4qtwQXHAY3yHT63JWfkoESmxJ2jm86zAV1yMJQml77ScDyv5MvEkzl0D7jLgqAsX-pdQDaVg7gZkBeXvT-s5hwiPf1mT9vPe39qf1XDzltRyl2o1zlFMIu560LLFEOO_SY0R1L0elKShdVjJJgbn0x6CUM8AbOd8NfCj4WsyoUXbMbGCH_Avu8IwH)/dm/005/3/xasiw62/s/live-h264-480.m3u8#cell=lcf-eu-north-1b",
+    "type": "stream",
+    "url": "https://geo.dailymotion.com/player/xh1xv.html?video=xasiw62",
     "logo": "https://i.imgur.com/K0Et3vD.png",
     "rating": "N/A",
     "category": "National"
@@ -98,7 +91,7 @@ var channels = [
     "name": "PPP TV",
     "type": "m3u8",
     "url": "https://video.pppfan.com/hls/master.m3u8",
-    "logo": "https://video.pppfan.com/hls/master.m3u8",
+    "logo": "https://i.imgur.com/m0Qdisc.png",
     "rating": "N/A",
     "category": "National"
   },
@@ -145,8 +138,8 @@ var channels = [
   },
     {
     "name": "Faith TV",
-    "type": "m3u8",
-    "url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796823762/ei/cgYZa-32MuDQmLAPnsOxsA4/ip/105.29.172.11/id/7Y08FycUnUE.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/tx/51929567/txs/51929566%2C51929567%2C51929568/hfr/1/demuxed/1/maudio/1/bui/AZIlyCgzXTTXv5vkyOiAtbKCVVLcB2O8f-Ow8NqyA2XLL0an23JHYAAph46iHcyWYPU5kf49NJ85f35r/spc/nfZ8ZsfF1QqwpS-8a5ChrbSy6rH6Wsv-oIvc8kKxciEvqQLJuAj1pGAlQEM5/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52390982/dover/13/itag/0/playlist_type/LIVE/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Ctx%2Ctxs%2Chfr%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRAIgebSkLE3e_dPeUG7FkBub-iwbTT3V1_mVhVFbFOfXmP4CIG3W82U3bji0tqBv6A5_4kXXq5mOBKFlXkWB3Q-Vqgjj/file/index.m3u8",
+    "type": "stream",
+    "url": "https://www.youtube.com/embed/7Y08FycUnUE?iv_load_policy=3&modestbranding=1&playinline=1&showinfo=0&rel=0&enablejsapi=1",
     "logo": "https://i.imgur.com/HxyDjxO.png",
     "rating": "N/A",
     "category": "National"
@@ -160,14 +153,6 @@ var channels = [
     "category": "National"
   },
   {
-    "name": "Elevate TV",
-    "type": "m3u8",
-    "url": "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
-    "logo": "https://i.imgur.com/M7xaQ7o.jpg",
-    "rating": "N/A",
-    "category": "National"
-  },
-    {
     "name": "Elevate TV",
     "type": "m3u8",
     "url": "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
