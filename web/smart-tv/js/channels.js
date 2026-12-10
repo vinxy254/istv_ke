@@ -34,9 +34,9 @@ const channels = [
   },
   {
     name: "KTN Home",
-    type: "stream",
-    //channelUrl: "UCKVsdeoHExltrWMuK0hOWmg",
-    streamUrl: "https://www.youtube.com/embed/hM0ny9Q-NFw?autoplay=1&rel=0&showinfo=0&enablejsapi=1&origin=https%3A%2F%2Fistvkenya.live",
+    type: "youtube",
+    channelUrl: "UCKVsdeoHExltrWMuK0hOWmg",
+    //streamUrl: "https://www.youtube.com/embed/hM0ny9Q-NFw?autoplay=1&rel=0&showinfo=0&enablejsapi=1&origin=https%3A%2F%2Fistvkenya.live",
     videoId: "E7SkI8eoZNU",
     logo: "https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/KTN.2014-present_logo.jpg/250px-KTN.2014-present_logo.jpg",
     category: "National",
@@ -99,7 +99,24 @@ const channels = [
     Rating: "N/A",
     infoPage: "N/A"
   },
-
+    {
+    name: "PPP TV",
+    type: "m3u8",
+    streamUrl: "https://video.pppfan.com/hls/master.m3u8",
+    logo: "https://i.imgur.com/m0Qdisc.png",
+    category: "National",
+    Rating: "N/A",
+    infoPage: "N/A"
+  },
+  {
+    name: "Switch TV",
+    type: "m3u8",
+    streamUrl: "https://geo.dailymotion.com/player/xh1xv.html?video=xasiw62",
+    logo: "https://i.imgur.com/K0Et3vD.png",
+    category: "National",
+    Rating: "N/A",
+    infoPage: "N/A"
+  },
   {
     name: "Ebru Africa",
     type: "stream",
@@ -137,6 +154,15 @@ const channels = [
     Rating: "N/A",
     infoPage: "N/A"
   },
+    {
+    name: "Hope Channel Kenya",
+    type: "m3u8",
+    streamUrl: "https://jstre.am/live/jsl:ormpCXeK3KR.m3u8",
+    logo: "https://i.imgur.com/aiV9bi2.png",
+    category: "National",
+    Rating: "N/A",
+    infoPage: "N/A"
+  },
   {
     name: "Family TV",
     type: "m3u8",
@@ -150,6 +176,15 @@ const channels = [
     name: "Younib TV",
     type: "m3u8",
     streamUrl: "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
+    logo: "https://livetvke.com/images/younibtv.jpg",
+    category: "National",
+    Rating: "N/A",
+    infoPage: "N/A"
+  },
+    {
+    name: "ELevate TV",
+    type: "m3u8",
+    streamUrl: "https://goliveafrica.media:9998/live/6b0bb9d5d96ba/index.m3u8",
     logo: "https://livetvke.com/images/younibtv.jpg",
     category: "National",
     Rating: "N/A",
@@ -190,7 +225,7 @@ const channels = [
     {
     name: "Weru TV",
     type: "stream",
-    streamUrl: "https://ok.ru/videoembed/330582007485?nochat=1&autoplay=0",
+    streamUrl: "https://ok.ru/videoembed/14785780981359?nochat=1",
     logo: "images/weru-tv-live.jpeg",
     category: "Local",
     Rating: "N/A",
